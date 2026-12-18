@@ -1,0 +1,4 @@
+host,software,status,cves_total,high_count,max_cvss,top_cve
+10.0.0.5,apache http_server 2.4.49,mock,2,2,9.8,CVE-2021-42013
+10.0.0.5,openbsd openssh 7.4,mock,2,1,9.8,CVE-2023-38408
+10.0.0.8,nginx nginx 1.27.3,mock,0,0,,-

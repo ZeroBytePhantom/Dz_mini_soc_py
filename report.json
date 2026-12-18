@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-18T15:31:26",
+  "total_ips": 73,
+  "threats_found": 4,
+  "vt_errors": 0,
+  "vulners_errors": 0,
+  "vt_mode": "VirusTotal API",
+  "vulners_mode": "MOCK (нет VULNERS_API_KEY)",
+  "threats": [
+    {
+      "src_ip": "10.128.0.221",
+      "total_events": 14,
+      "dns_queries": 0,
+      "critical_alerts": 5,
+      "dns_peak": 0,
+      "scope": "внутренний",
+      "vt_malicious": null,
+      "vt_status": "skipped (внутренний IP)",
+      "reason": "критичные алерты Suricata (5)",
+      "is_threat": true
+    },
+    {
+      "src_ip": "10.128.0.241",
+      "total_events": 13,
+      "dns_queries": 0,
+      "critical_alerts": 10,
+      "dns_peak": 0,
+      "scope": "внутренний",
+      "vt_malicious": null,
+      "vt_status": "skipped (внутренний IP)",
+      "reason": "критичные алерты Suricata (10)",
+      "is_threat": true
+    },
+    {
+      "src_ip": "10.128.0.207",
+      "total_events": 8,
+      "dns_queries": 0,
+      "critical_alerts": 5,
+      "dns_peak": 0,
+      "scope": "внутренний",
+      "vt_malicious": null,
+      "vt_status": "skipped (внутренний IP)",
+      "reason": "критичные алерты Suricata (5)",
+      "is_threat": true
+    },
+    {
+      "src_ip": "10.128.0.201",
+      "total_events": 6,
+      "dns_queries": 0,
+      "critical_alerts": 6,
+      "dns_peak": 0,
+      "scope": "внутренний",
+      "vt_malicious": null,
+      "vt_status": "skipped (внутренний IP)",
+      "reason": "критичные алерты Suricata (6)",
+      "is_threat": true
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "host": "10.0.0.5",
+      "software": "apache http_server 2.4.49",
+      "status": "mock",
+      "cves_total": 2,
+      "high_count": 2,
+      "max_cvss": 9.8,
+      "top_cve": "CVE-2021-42013",
+      "cves": [
+        {
+          "id": "CVE-2021-42013",
+          "cvss": 9.8
+        },
+        {
+          "id": "CVE-2021-41773",
+          "cvss": 7.5
+        }
+      ]
+    },
+    {
+      "host": "10.0.0.5",
+      "software": "openbsd openssh 7.4",
+      "status": "mock",
+      "cves_total": 2,
+      "high_count": 1,
+      "max_cvss": 9.8,
+      "top_cve": "CVE-2023-38408",
+      "cves": [
+        {
+          "id": "CVE-2023-38408",
+          "cvss": 9.8
+        },
+        {
+          "id": "CVE-2018-15473",
+          "cvss": 5.3
+        }
+      ]
+    },
+    {
+      "host": "10.0.0.8",
+      "software": "nginx nginx 1.27.3",
+      "status": "mock",
+      "cves_total": 0,
+      "high_count": 0,
+      "max_cvss": NaN,
+      "top_cve": "-",
+      "cves": []
+    }
+  ],
+  "attacked_vulnerable_hosts": []
+}

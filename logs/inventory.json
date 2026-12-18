@@ -1,0 +1,20 @@
+[
+  {
+    "host": "10.0.0.5",
+    "vendor": "apache",
+    "product": "http_server",
+    "version": "2.4.49"
+  },
+  {
+    "host": "10.0.0.5",
+    "vendor": "openbsd",
+    "product": "openssh",
+    "version": "7.4"
+  },
+  {
+    "host": "10.0.0.8",
+    "vendor": "nginx",
+    "product": "nginx",
+    "version": "1.27.3"
+  }
+]
